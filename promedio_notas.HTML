@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> notas_promedio </title>
+</head>
+<body>
+    <script type="text/javascript">
+    var n;
+    var N1;
+    var N2;
+    var N3;
+    var p;
+    n=prompt('Ingrese su nombre: ');
+    N1=prompt('Ingrese su primera nota: ');
+    N2=prompt('Ingrese su segunda nota: ');
+    N3=prompt('Ingrese su tercera nota: ');
+    p= (((parseInt(N1)*1+parseInt(N2)*1+parseInt(N3)*1))/3).toFixed(1);
+    if (p>7) {
+        alert("El promedio de sus notas es: "+p+" ¡APROBO!");
+     } else {
+        alert("El promedio de sus notas es: "+p+" DESAPROBO");
+     }
+</script>
+</body>
+</html>
